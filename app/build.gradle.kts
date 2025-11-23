@@ -21,8 +21,8 @@ dependencies {
 
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 
-    // This dependency is used by the application.
-    implementation(libs.guava)
+    // DuckDB JDBC for embedded analytics/database operations
+    implementation(libs.duckdb.jdbc)
 }
 
 // Apply a specific Java toolchain to ease working on different environments.
