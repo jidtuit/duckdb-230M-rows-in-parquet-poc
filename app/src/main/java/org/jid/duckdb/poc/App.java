@@ -11,6 +11,13 @@ import java.util.Properties;
 import java.util.function.Consumer;
 
 /// Data extracted from [here](https://opencoesione.gov.it/en/opendata/#!progetti_tema_section)
+/// Use this script to copy multiple times a parquet file so you can get to the 230M rows
+/// ```java
+/// for i in {1..100}
+/// do
+/// cp "./progetti_20250831.parquet" "./progetti_20250831_${i}.parquet"
+/// done
+/// ```
 public class App {
     private static final String COUNT_QUERY = "SELECT count(*) FROM '../italianGovOriginalData230M/*.parquet'";
 
